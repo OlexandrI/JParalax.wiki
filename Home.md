@@ -3,6 +3,7 @@
 Download and include parallax.js in your document after including jQuery.
 
 `<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>`
+
 `<script src="/path/to/parallax.js"></script>`
 
 # Useage
@@ -16,7 +17,7 @@ To easily add a parallax effect behind an element, add data-parallax="scroll" to
 
 To call the parallax plugin manually, simply select your target element with jQuery and do the following:
 
-`$('.parallax-window').parallax();`
+`$('.parallax-window').JParallax();`
 
 # Options
 
